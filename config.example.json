@@ -1,0 +1,29 @@
+{
+  "startup_delay_seconds": 3,
+  "listen_timeout_seconds": 120,
+  "notify": true,
+  "terminal": [
+    "gnome-terminal"
+  ],
+  "browser": [
+    "firefox"
+  ],
+  "urls": [
+    "https://claude.ai/",
+    "https://claude.ai/messages",
+    "https://www.linkedin.com/feed/",
+    "https://x.com/home",
+    "https://www.youtube.com/",
+    "https://mail.google.com/mail/u/0/"
+  ],
+  "apps": [],
+  "input_device": null,
+  "detector": {
+    "min_level": 0.015,
+    "rise_ratio": 4.0,
+    "min_brightness": 0.10,
+    "decay_ms": 200,
+    "min_gap_s": 0.15,
+    "max_gap_s": 1.0
+  }
+}
